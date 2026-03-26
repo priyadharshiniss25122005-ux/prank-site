@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Free Recharge</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(to right, orange, red);
+            text-align: center;
+            color: white;
+        }
+        .box {
+            margin-top: 100px;
+            background: white;
+            color: black;
+            padding: 20px;
+            border-radius: 10px;
+            display: inline-block;
+        }
+        input {
+            padding: 10px;
+            margin: 10px;
+        }
+        button {
+            padding: 10px 20px;
+            background: green;
+            color: white;
+            border: none;
+        }
+        #prank {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<div id="formPage" class="box">
+    <h2>🎁 Free Recharge ₹199 🎁</h2>
+    <input type="text" id="name" placeholder="Enter Name"><br>
+    <input type="text" placeholder="Enter Number"><br>
+    <button onclick="showPrank()">Submit</button>
+</div>
+
+<div id="prank" class="box">
+    <h2 id="resultText"></h2>
+    <img src="meme.jpg" width="200">
+</div>
+
+<script>
+function showPrank() {
+    var name = document.getElementById("name").value;
+
+    document.getElementById("formPage").style.display = "none";
+    document.getElementById("prank").style.display = "block";
+
+    document.getElementById("resultText").innerHTML =
+        name + " 😭 Unakku kovindha! 😂";
+}
+</script>
+
+</body>
+</html>
